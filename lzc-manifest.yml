@@ -7,11 +7,10 @@ application:
   upstreams:
     - location: /
       backend: http://pansou:80/
-
 services:
   pansou:
-    # upstream: ghcr.io/fish2018/pansou-web:latest（前后端集成，无版本 tag）
-    image: ghcr.nju.edu.cn/fish2018/pansou-web:latest@sha256:991624ffcab4f04d0cd059bdaa8e6dbb2cd64a2424feb5f21f79e911194c650a
+    # upstream: ghcr.io/fish2018/pansou-web:latest@sha256:9bbcc814840f7ec91a5de7dac5d9da93a05c75e2ff0da4922c9fe62360e5e919
+    image: ghcr.nju.edu.cn/fish2018/pansou-web:latest@sha256:9bbcc814840f7ec91a5de7dac5d9da93a05c75e2ff0da4922c9fe62360e5e919
     environment:
       - TZ=Asia/Shanghai
       # 数据目录（缓存/日志统一在 /app/data）
