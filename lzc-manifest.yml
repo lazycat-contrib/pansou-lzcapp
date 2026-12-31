@@ -9,8 +9,8 @@ application:
       backend: http://pansou:80/
 services:
   pansou:
-    # upstream: ghcr.io/fish2018/pansou-web:latest@sha256:9bbcc814840f7ec91a5de7dac5d9da93a05c75e2ff0da4922c9fe62360e5e919
-    image: ghcr.nju.edu.cn/fish2018/pansou-web:latest@sha256:9bbcc814840f7ec91a5de7dac5d9da93a05c75e2ff0da4922c9fe62360e5e919
+    # upstream: ghcr.io/fish2018/pansou-web:latest@sha256:4edd903358dd2b06d0565dc473f11b9a9b6a46346abb589f603158d474d611c8
+    image: ghcr.nju.edu.cn/fish2018/pansou-web:latest@sha256:4edd903358dd2b06d0565dc473f11b9a9b6a46346abb589f603158d474d611c8
     environment:
       - TZ=Asia/Shanghai
       # 数据目录（缓存/日志统一在 /app/data）
